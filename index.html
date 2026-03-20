@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Personal Portfolio</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body>
+        <div id="header">
+            <div class="container">
+                <nav>
+                    <img src="background.png" class="logo">
+                    <ul>
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-text">
+                    <p>Aspiring AI & Data Science Engineer</p>
+                    <h1>Hi, I'm Sameera, <span class="typing-text">Building Smarter Tomorrows</span></h1>
+                </div>
+            </div>
+        </div>
+        <!-----------------About------------->
+        <div id="about" class="fade-in">
+            <div class="container">
+                <div class="row">
+                    <div class="about-col-1">
+                        <img src="Profile.jpg">
+                    </div>
+                    <div class="about-col-2">
+                        <h1 class="sub-title">About Me</h1>
+                        <p>Hi, I'm Sameera — a B.Tech Artificial Intelligence and Data Science student at Sri Eshwar College of Engineering, Coimbatore. I'm passionate about leveraging intelligent systems and data-driven technologies to solve real-world challenges. I love exploring how AI can create smarter, more efficient solutions across various domains.</p><br><br> 
+                            <p>I'm currently building my skills in programming languages like C, C++,Java and Python, along with frontend technologies such as HTML, CSS, JavaScript and React.js. Through hands-on projects and continuous learning, I'm shaping a strong foundation in both software development and AI-driven problem-solving.</p>
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('education')">Education</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="education">
+                            <ul>
+                               <li><span>B.Tech Artificial Intelligence and Data Science (2024-2028)</span><br><br>Sri Eshwar Engineering College</li><br>
+                               <li><span>Higher Secondary (2008-2023)</span><br><br>Excel Central School </li><br>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-------------------My Skills-------------------->
+        <div id="skills" class="fade-in">
+        <div class="container">
+            <h1 class="sub-title">Skills</h1>
+            
+            <div class="skills-list">
+            <!-- Languages -->
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h2>Programming Languages</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fab fa-cuttlefish"></i> C</span>
+                    <span class="skill-item"><i class="fab fa-cuttlefish"></i> C++</span>
+                    <span class="skill-item"><i class="fab fa-python"></i> Python</span>
+                    <span class="skill-item"><i class="fab fa-java"></i> Java</span>
+                </div>
+            </div>
+            <!-- Web Technologies -->
+            <div class="skill-card">
+                <i class="fas fa-globe"></i>
+                <h2>Web Technologies</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fab fa-html5"></i> HTML</span>
+                    <span class="skill-item"><i class="fab fa-css3-alt"></i> CSS</span>
+                    <span class="skill-item"><i class="fab fa-js-square"></i> JavaScript</span>
+                </div>
+            </div>
+            <!-- Frontend -->
+            <div class="skill-card">
+                <i class="fas fa-laptop-code"></i>
+                <h2>Frontend Technologies</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fab fa-react"></i> React.js</span>
+                </div>
+            </div>
+            <!-- Backend -->
+            <div class="skill-card">
+                <i class="fas fa-server"></i>
+                <h2>Backend Technologies</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fab fa-node-js"></i> Node.js</span>
+                </div>
+            </div>
+            <!-- Databases -->
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h2>Databases</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fas fa-database"></i> MySQL</span>
+                    <span class="skill-item"><i class="fas fa-database"></i> MongoDB</span>
+                </div>
+            </div>
+            <!-- Data Science -->
+            <div class="skill-card">
+                <i class="fas fa-chart-line"></i>
+                <h2>Data Science Libraries</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fas fa-table"></i> Pandas</span>
+                    <span class="skill-item"><i class="fas fa-calculator"></i> NumPy</span>
+                </div>
+            </div>
+            <!-- Developer Tools -->
+            <div class="skill-card">
+                <i class="fas fa-tools"></i>
+                <h2>Developer Tools</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fas fa-code"></i> VS Code</span>
+                    <span class="skill-item"><i class="fab fa-github"></i> GitHub</span>
+                    <span class="skill-item"><i class="fas fa-book"></i> Jupyter Notebook</span>
+                </div>
+            </div>
+            <!-- Design & Productivity Tools -->
+            <div class="skill-card">
+                <i class="fas fa-palette"></i>
+                <h2>Design & Productivity</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fas fa-paint-brush"></i> Canva</span>
+                    <span class="skill-item"><i class="fab fa-figma"></i> Figma</span>
+                    <span class="skill-item"><i class="fas fa-file-excel"></i> Excel</span>
+                    <span class="skill-item"><i class="fas fa-file-powerpoint"></i> PowerPoint</span>
+                </div>
+            </div>
+            <!-- Core Concepts -->
+            <div class="skill-card">
+                <i class="fas fa-brain"></i>
+                <h2>Core Concepts</h2>
+                <div class="skill-icons">
+                    <span class="skill-item"><i class="fas fa-project-diagram"></i> DSA (Intermediate)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!---------------------------My Projects------------------->
+        <div id="projects" class="fade-in">
+            <div class="container">
+                <h1 class="sub-title">My Projects</h1>
+                <div class="project-list">
+                    <div class="project">
+                        <img src="carsafety.avif"> 
+                        <div class="project-title">
+                            <h3>BlinkSense: Driver Drowsiness Detection</h3>
+                        </div>
+                        <div class="layer">
+                            <p>BlinkSense is a real-time driver safety system that uses eye-metric analysis to detect signs of drowsiness. By monitoring blink patterns and eye aspect ratio through a camera feed, the system identifies fatigue and instantly triggers alerts to help prevent accidents.</p>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="athletics.jpg"> 
+                        <div class="project-title">
+                            <h3>Al-Powered Mobile Platform for Democratizing Sports Talent Assessment</h3>
+                        </div>
+                        <div class="layer">
+                            <p>The Athlete Talent Assessment System (ATAS) uses AI, data analytics, and mobile technology to replace slow, biased, and manual talent evaluation methods. With automated performance assessment, video-based skill analysis, and real-time feedback, it ensures faster talent identification, higher accuracy, greater inclusivity, and transparent selection for sports development across all regions.</p>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="f3e5b6_063c4a66b7554b18adc5e37b562a1309~mv2.jpg"> 
+                        <div class="project-title">
+                            <h3>Automatic Number Plate Recognition System</h3>
+                        </div>
+                        <div class="layer">
+                            <p>Automatic Number Plate Recognition (ANPR) is a smart system that uses AI to find and read vehicle number plates from pictures or videos. It works in two steps: first, it finds the number plate on the vehicle (object detection), and then it reads the letters and numbers on it (OCR). This helps to automatically check vehicles without needing a person to do it manually.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!------------------------------------Contact-------------------->
+        <div id="contact" class="fade-in">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-left">
+                        <h1 class="sub-title">Let's Connect</h1>
+                        <p>Ready to collaborate on exciting AI projects? Let's build something amazing together!</p>
+                        <div class="contact-info">
+                            <p><i class="fa fa-paper-plane"></i>tsameera2005@gmail.com</p>
+                            <p><i class="fa fa-phone"></i>8925124588</p>
+                            <p><i class="fa fa-map-marker-alt"></i>Coimbatore, Tamil Nadu</p>
+                        </div>
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/sameera-t-18b695337" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/Sameera-20072005" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="mailto:tsameera2005@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                            <a href="https://wa.me/8925124588" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                        <a href="Sameera T_Resume.pdf" download class="btn btn2">Download Resume</a>
+                    </div>
+                    <div class="contact-right">
+                        <form name="submit-to-google-sheet">
+                            <input type="text" name="Name" placeholder="Your Name" required>
+                            <input type="email" name="Email" placeholder="Your Email" required>
+                            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                            <button type="submit" class="btn btn2">Submit</button>
+                        </form>
+                        <span id="msg"></span>
+                    </div>
+                </div> 
+            </div>
+        </div>
+    <script>
+        var tablinks=document.getElementsByClassName("tab-links");
+        var tabcontents=document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+
+        // Form validation and submission
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById('msg');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+
+            // Basic validation
+            const name = form.Name.value.trim();
+            const email = form.Email.value.trim();
+            const message = form.Message.value.trim();
+
+            if (!name || !email || !message) {
+                msg.innerHTML = "Please fill in all fields.";
+                msg.style.color = "#ff004f";
+                return;
+            }
+
+            if (!isValidEmail(email)) {
+                msg.innerHTML = "Please enter a valid email address.";
+                msg.style.color = "#ff004f";
+                return;
+            }
+
+            // Show success message
+            msg.innerHTML = "Thank you! Your message has been sent successfully.";
+            msg.style.color = "#61b752";
+            form.reset();
+
+            setTimeout(() => {
+                msg.innerHTML = "";
+            }, 5000);
+        });
+
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+    </script>
+    </body>
+    </html>
