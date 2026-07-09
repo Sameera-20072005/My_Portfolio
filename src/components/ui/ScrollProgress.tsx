@@ -10,7 +10,7 @@ export function ScrollProgress() {
       className="fixed top-0 left-0 right-0 h-[2px] z-[100] origin-left"
       style={{
         scaleX,
-        background: "linear-gradient(to right, #46E62F, #42A637, #CDEAE6)",
+        background: "linear-gradient(to right, #95DFF2, #97A5EE, #B795E4)",
       }}
       aria-hidden="true"
     />
