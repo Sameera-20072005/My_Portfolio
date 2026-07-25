@@ -301,7 +301,7 @@ export const education = [
     grade: "Percentage: 82.8%",
     description:
       "Completed Higher Secondary Certificate under the ISC board with a focus on Physics, Chemistry, Mathematics, and Biology.",
-    achievements: ["Percentage: 90.1%"],
+    achievements: ["Percentage: 82.8%"],
   },
   {
     institution: "Excel Central School (ICSE)",
@@ -310,15 +310,15 @@ export const education = [
     grade: "Percentage: 90.1%",
     description:
       "Completed Secondary School Leaving Certificate under the ICSE board.",
-    achievements: ["Percentage: 82.8%"],
+    achievements: ["Percentage: 90.1%"],
   },
 ];
 
 // ─── Achievements (animated counters) ────────────────────────────────────────
 export const achievements = [
   { label: "Problems Solved", value: 1800, suffix: "+", icon: "Brain" },
-  { label: "LeetCode Problems", value: 250, suffix: "+", icon: "Code2" },
-  { label: "HackerRank Problems", value: 185, suffix: "", icon: "Trophy" },
+  { label: "LeetCode Problems", value: 270, suffix: "+", icon: "Code2" },
+  { label: "HackerRank Problems", value: 100, suffix: "", icon: "Trophy" },
   { label: "Certifications", value: 8, suffix: "", icon: "Award" },
   { label: "Hackathon Finals", value: 4, suffix: "", icon: "Zap" },
   { label: "SkillRack Medals", value: 457, suffix: "", icon: "Medal" },
@@ -370,8 +370,8 @@ export const codingPlatforms = [
     link: "https://leetcode.com/u/Sameera_T_2007/",
     username: "Sameera_T_2007",
     stats: [
-      { label: "Problems Solved", value: "250+" },
-      { label: "Contest Rating", value: "1646" },
+      { label: "Problems Solved", value: "270+" },
+      { label: "Contest Rating", value: "1708" },
     ],
     badges: ["270+ Solved", "Rating: 1708"],
   },
