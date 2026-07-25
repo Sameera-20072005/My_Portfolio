@@ -186,9 +186,21 @@
     color: hsl(var(--foreground));
   }
 
+  .dark .btn-secondary {
+    background: rgba(151, 165, 238, 0.12);
+    border-color: rgba(151, 165, 238, 0.4);
+    color: hsl(var(--foreground));
+  }
+
   .btn-secondary:hover {
-    background: rgba(151, 165, 238, 0.08);
+    background: rgba(151, 165, 238, 0.12);
     border-color: rgba(151, 165, 238, 0.6);
+    transform: translateY(-2px);
+  }
+
+  .dark .btn-secondary:hover {
+    background: rgba(151, 165, 238, 0.22);
+    border-color: rgba(151, 165, 238, 0.7);
     transform: translateY(-2px);
   }
 

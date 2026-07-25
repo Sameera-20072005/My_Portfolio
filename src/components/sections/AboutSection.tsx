@@ -36,19 +36,19 @@ export function AboutSection() {
             className="lg:col-span-2 flex flex-col items-center gap-6"
           >
             {/* Profile image */}
-            <div className="relative w-52 h-52 md:w-60 md:h-60">
+            <div className="relative w-64 h-80 md:w-72 md:h-96">
               <div
-                className="absolute inset-0 rounded-full blur-2xl opacity-25 scale-110"
+                className="absolute inset-0 rounded-[40%] blur-2xl opacity-25 scale-110"
                 style={{ background: "radial-gradient(circle, #97A5EE, #B795E4)" }}
                 aria-hidden="true"
               />
-              <div className="relative w-full h-full rounded-full overflow-hidden border-2 glass" style={{ borderColor: "rgba(151,165,238,0.4)" }}>
+              <div className="relative w-full h-full rounded-[40%] overflow-hidden border-2 glass" style={{ borderColor: "rgba(151,165,238,0.4)" }}>
                 <Image
                   src={personalInfo.avatar}
                   alt={`Profile photo of ${personalInfo.name}`}
                   fill
-                  sizes="240px"
-                  className="object-cover"
+                  sizes="288px"
+                  className="object-cover object-top"
                   priority
                 />
               </div>

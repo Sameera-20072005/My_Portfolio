@@ -16,7 +16,7 @@ export const personalInfo = {
   github: "https://github.com/Sameera-20072005",
   linkedin: "http://www.linkedin.com/in/sameera-t-18b695337",
   resume: "/resume.pdf",
-  avatar: "/profile.jpeg",
+  avatar: "/profile.png",
 };
 
 // ─── About ────────────────────────────────────────────────────────────────────
@@ -298,16 +298,16 @@ export const education = [
     institution: "Excel Central School (ISC)",
     degree: "HSC – Science Stream",
     duration: "2021 – 2023",
-    grade: "Percentage: 90.1%",
+    grade: "Percentage: 82.8%",
     description:
-      "Completed Higher Secondary Certificate under the ISC board with a focus on Physics, Chemistry, Mathematics, and Computer Science.",
+      "Completed Higher Secondary Certificate under the ISC board with a focus on Physics, Chemistry, Mathematics, and Biology.",
     achievements: ["Percentage: 90.1%"],
   },
   {
     institution: "Excel Central School (ICSE)",
     degree: "SSLC",
     duration: "2020 – 2021",
-    grade: "Percentage: 82.8%",
+    grade: "Percentage: 90.1%",
     description:
       "Completed Secondary School Leaving Certificate under the ICSE board.",
     achievements: ["Percentage: 82.8%"],
@@ -347,6 +347,9 @@ export const certificateImages = [
   { id: 8, image: "/achievements/certificates/certificate8.jpeg" },
   { id: 9, image: "/achievements/certificates/certificate9.jpeg" },
   { id: 10, image: "/achievements/certificates/certificate10.jpeg" },
+  { id: 11, image: "/achievements/certificates/certificate11.png" },
+  { id: 12, image: "/achievements/certificates/certificate12.jpg" },
+  { id: 13, image: "/achievements/certificates/certificate13.png" },
 ];
 
 // ─── Coding Platforms ─────────────────────────────────────────────────────────
@@ -370,7 +373,7 @@ export const codingPlatforms = [
       { label: "Problems Solved", value: "250+" },
       { label: "Contest Rating", value: "1646" },
     ],
-    badges: ["250+ Solved", "Rating: 1646"],
+    badges: ["270+ Solved", "Rating: 1708"],
   },
   {
     name: "HackerRank",
@@ -379,11 +382,11 @@ export const codingPlatforms = [
     link: "https://www.hackerrank.com/profile/sameera_t2024ai1",
     username: "sameera_t2024ai1",
     stats: [
-      { label: "Problems Solved", value: "185" },
+      { label: "Problems Solved", value: "100+" },
       { label: "C++ Stars", value: "2★" },
       { label: "C Stars", value: "2★" },
     ],
-    badges: ["2★ C++", "2★ C", "185 Solved"],
+    badges: ["2★ C++", "2★ C", "100+ Solved"],
   },
   {
     name: "SkillRack",
@@ -478,6 +481,13 @@ export const certifications = [
     issuer: "Spoken Tutorial Project, IIT Bombay",
     date: "Dec 2024",
     category: "Programming",
+    verified: true,
+  },
+  {
+    name: "Linguaskill Business",
+    issuer: "Cambridge University",
+    date: "June 2026",
+    category: "Language",
     verified: true,
   },
 ];
