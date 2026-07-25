@@ -16,8 +16,8 @@ const ThemeContext = createContext<ThemeContextValue>({
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   // Initialize from localStorage synchronously on first render to avoid flash
   const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof window === "undefined") return "dark";
-    return (localStorage.getItem("theme") as Theme) ?? "dark";
+    if (typeof window === "undefined") return "light";
+    return (localStorage.getItem("theme") as Theme) ?? "light";
   });
 
   useEffect(() => {
