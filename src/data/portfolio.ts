@@ -232,7 +232,7 @@ export const projects = [
     tech: ["Python", "LangGraph", "LLM", "NLP", "React.js", "React Flow", "PDF Parsing", "Multi-Agent AI"],
     image: "/researchmindai.jpeg",
     github: "https://github.com/Sameera-20072005/ResearchMindAI_GenAI_Internship.git",
-    live: "#",
+    live: "https://research-mind-ai-gen-ai-internship.vercel.app/",
     featured: false,
     placeholder: false,
     problem:
@@ -284,7 +284,7 @@ export const education = [
     institution: "Sri Eshwar College of Engineering",
     degree: "B.Tech – Artificial Intelligence & Data Science",
     duration: "2024 – 2028",
-    grade: "CGPA: 8.52 (up to 4th Semester)",
+    grade: "CGPA: 8.51 (up to 4th Semester)",
     description:
       "Pursuing a specialisation in AI & Data Science with coursework covering machine learning, data structures, databases, web technologies, and software engineering.",
     achievements: [
@@ -317,7 +317,7 @@ export const education = [
 // ─── Achievements (animated counters) ────────────────────────────────────────
 export const achievements = [
   { label: "Problems Solved", value: 1800, suffix: "+", icon: "Brain" },
-  { label: "LeetCode Problems", value: 270, suffix: "+", icon: "Code2" },
+  { label: "LeetCode Problems", value: 300, suffix: "+", icon: "Code2" },
   { label: "HackerRank Problems", value: 100, suffix: "", icon: "Trophy" },
   { label: "Certifications", value: 8, suffix: "", icon: "Award" },
   { label: "Hackathon Finals", value: 4, suffix: "", icon: "Zap" },
@@ -370,10 +370,10 @@ export const codingPlatforms = [
     link: "https://leetcode.com/u/Sameera_T_2007/",
     username: "Sameera_T_2007",
     stats: [
-      { label: "Problems Solved", value: "270+" },
-      { label: "Contest Rating", value: "1708" },
+      { label: "Problems Solved", value: "300+" },
+      { label: "Contest Rating", value: "1813" },
     ],
-    badges: ["270+ Solved", "Rating: 1708"],
+    badges: ["300+ Solved", "Rating: 1813"],
   },
   {
     name: "HackerRank",
