@@ -22,7 +22,7 @@ export const personalInfo = {
 // ─── About ────────────────────────────────────────────────────────────────────
 export const aboutContent = {
   intro:
-    "I'm Sameera T, a B.Tech student specialising in Artificial Intelligence & Data Science at Sri Eshwar College of Engineering, Coimbatore (2024–2028), with a CGPA of 8.52.",
+    "I'm Sameera T, a B.Tech student specialising in Artificial Intelligence & Data Science at Sri Eshwar College of Engineering, Coimbatore (2024–2028), with a CGPA of 8.51.",
   passion:
     "I'm passionate about building intelligent, real-world solutions at the intersection of AI and full-stack development. From real-time computer vision systems to AI-powered disaster response platforms and peer-to-peer web applications, I enjoy turning complex problems into clean, impactful software.",
   competitive:
@@ -33,7 +33,7 @@ export const aboutContent = {
     { label: "CGPA", value: "8.51" },
     { label: "Problems Solved", value: "1800+" },
     { label: "Hackathon Finals", value: "4" },
-    { label: "Certifications", value: "8" },
+    { label: "Certifications", value: "10" },
   ],
 };
 
@@ -428,10 +428,31 @@ export const codingPlatforms = [
 // ─── Certifications ───────────────────────────────────────────────────────────
 export const certifications = [
   {
-    name: "Mastering Data Structures & Algorithms using C and C++",
-    issuer: "Udemy",
-    date: "May 2025",
-    category: "DSA",
+    name: "Social Networks",
+    issuer: "NPTEL",
+    date: "November 2026",
+    category: "Netwroking",
+    verified: true,
+  },
+  {
+    name: "Responsible and Safe AI Systems",
+    issuer: "NPTEL",
+    date: "November 2026",
+    category: "AI",
+    verified: true,
+  },
+  {
+    name: "Linguaskill Business",
+    issuer: "Cambridge University",
+    date: "June 2026",
+    category: "Language",
+    verified: true,
+  },
+  {
+    name: "Design Thinking – A Primer (Elite – Silver Badge)",
+    issuer: "NPTEL",
+    date: "Apr 2026",
+    category: "Other",
     verified: true,
   },
   {
@@ -442,10 +463,10 @@ export const certifications = [
     verified: true,
   },
   {
-    name: "Design Thinking – A Primer (Elite – Silver Badge)",
-    issuer: "NPTEL",
-    date: "Apr 2026",
-    category: "Other",
+    name: "Mastering Data Structures & Algorithms using C and C++",
+    issuer: "Udemy",
+    date: "May 2025",
+    category: "DSA",
     verified: true,
   },
   {
@@ -481,13 +502,6 @@ export const certifications = [
     issuer: "Spoken Tutorial Project, IIT Bombay",
     date: "Dec 2024",
     category: "Programming",
-    verified: true,
-  },
-  {
-    name: "Linguaskill Business",
-    issuer: "Cambridge University",
-    date: "June 2026",
-    category: "Language",
     verified: true,
   },
 ];
