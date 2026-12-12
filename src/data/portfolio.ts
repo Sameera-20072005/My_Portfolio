@@ -30,7 +30,7 @@ export const aboutContent = {
   objective:
     "My goal is to leverage AI and full-stack development skills to build products that solve meaningful problems for real people — and to keep growing as an engineer through every project I ship.",
   highlights: [
-    { label: "CGPA", value: "8.52" },
+    { label: "CGPA", value: "8.51" },
     { label: "Problems Solved", value: "1800+" },
     { label: "Hackathon Finals", value: "4" },
     { label: "Certifications", value: "8" },
