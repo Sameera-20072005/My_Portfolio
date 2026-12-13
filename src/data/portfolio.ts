@@ -26,7 +26,7 @@ export const aboutContent = {
   passion:
     "I'm passionate about building intelligent, real-world solutions at the intersection of AI and full-stack development. From real-time computer vision systems to AI-powered disaster response platforms and peer-to-peer web applications, I enjoy turning complex problems into clean, impactful software.",
   competitive:
-    "Beyond academics, I actively participate in competitive programming across platforms like LeetCode, HackerRank, SkillRack, and CodeChef, having solved **1,800+ problems** in total. I also participated in **ICPC AlgoQueen – The Girls Programming Cup 2026**, securing **All India Rank 286 in the College Category**, which reflects my consistent problem-solving practice and passion for algorithmic challenges. Additionally, I enjoy participating in hackathons, having reached the finals of **Dr. Kalam Awards 2025, Hackverse 2026, and Technovation at Kurukshetra (Anna University)**.",
+    "Beyond academics, I actively participate in competitive programming across platforms like LeetCode, HackerRank, SkillRack, and CodeChef, having solved 1,800+ problems in total. I also participated in ICPC AlgoQueen – The Girls Programming Cup 2026, securing All India Rank 286 in the College Category, which reflects my consistent problem-solving practice and passion for algorithmic challenges. Additionally, I enjoy participating in hackathons, having reached the finals of Dr. Kalam Awards 2025, Hackverse 2026, and Technovation at Kurukshetra (Anna University).",
   objective:
     "My goal is to leverage AI and full-stack development skills to build products that solve meaningful problems for real people — and to keep growing as an engineer through every project I ship.",
   highlights: [
