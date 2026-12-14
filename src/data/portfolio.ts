@@ -33,7 +33,7 @@ export const aboutContent = {
     { label: "CGPA", value: "8.51" },
     { label: "Problems Solved", value: "1800+" },
     { label: "Hackathon Finals", value: "4" },
-    { label: "Certifications", value: "16" },
+    { label: "Certifications", value: "20" },
   ],
 };
 
