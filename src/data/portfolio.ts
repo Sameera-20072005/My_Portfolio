@@ -353,7 +353,11 @@ export const certificateImages = [
   { id: 13, image: "/achievements/certificates/certificate13.png" },
   { id: 14, image: "/achievements/certificates/certificate14.jpeg" },
   { id: 15, image: "/achievements/certificates/certificate15.jpeg" },
-  { id: 16, image: "/achievements/certificates/certificate16.png" }
+  { id: 16, image: "/achievements/certificates/certificate16.png" },
+  { id: 17, image: "/achievements/certificates/certificate17.png" },
+  { id: 18, image: "/achievements/certificates/certificate18.png" },
+  { id: 19, image: "/achievements/certificates/certificate19.png" },
+  { id: 20, image: "/achievements/certificates/certificate20.png" },
 ];
 
 // ─── Coding Platforms ─────────────────────────────────────────────────────────
