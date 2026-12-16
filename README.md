@@ -21,7 +21,7 @@ Start the development server:
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser. The development server refreshes as you edit files.
+Open [http://localhost:3000] in your browser. The development server refreshes as you edit files.
 
 ## Available commands
 
