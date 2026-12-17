@@ -214,7 +214,7 @@ export const projects = [
     image: "/disaster-platform.jpg",
     github: "https://github.com/Sameera-20072005/Disaster_Preparedness_Dashboard.git",
     live: "https://disaster-preparedness-dashboard-75t.vercel.app",
-    featured: true,
+    featured: false,
     placeholder: false,
     problem:
       "Communities in disaster-prone areas lack accessible, real-time tools for health risk assessment and emergency guidance.",
