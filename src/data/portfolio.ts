@@ -77,9 +77,9 @@ export const projects = [
     "React",
     "FastAPI"
   ],
-  image: "/autocleanai.jpeg",
-  github: "#",
-  live: "#",
+  image: "/autoclean.jpeg",
+  github: "https://github.com/Sameera-20072005/AutoClean_AI.git",
+  live: "https://auto-clean-ai-4uqj-self.vercel.app/",
   featured: true,
   placeholder: false,
   problem:
