@@ -59,8 +59,51 @@ export const skills = {
 // ─── Projects ─────────────────────────────────────────────────────────────────
 export const projects = [
   // ── Project 1 ──────────────────────────────────────────────────────────────
+
+{
+  id: 1,
+  title: "AutoClean AI: Smart Multimodal Data Cleaning System",
+  description:
+    "An intelligent data cleaning system that uses machine learning to detect, repair, and validate defects in tabular and image datasets.",
+  longDescription:
+    "AutoClean AI automates dataset quality improvement through three core algorithms: ADDA (Adaptive Data Defect Detection Algorithm), ADRA (Adaptive Data Repair Algorithm), and ARVA (Adaptive Repair Validation Algorithm). It identifies issues such as missing values, outliers, duplicates, inconsistent entries, and supported image defects, applies suitable repair techniques, and validates the cleaned output.",
+  category: "AI/ML",
+  tech: [
+    "Python",
+    "Scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Extra Trees Classifier",
+    "React",
+    "FastAPI"
+  ],
+  image: "/autocleanai.jpeg",
+  github: "#",
+  live: "#",
+  featured: true,
+  placeholder: false,
+  problem:
+    "Real-world datasets often contain missing values, outliers, duplicates, inconsistent entries, and poor-quality images. Traditional cleaning methods require manual effort or rely on fixed rules, making it difficult to handle different defect types and validate repaired data through a unified workflow.",
+  features: [
+    "Multimodal dataset support for tabular and image data",
+    "ADDA-based automatic defect detection",
+    "ADRA-based adaptive data repair",
+    "ARVA-based repair validation",
+    "Dataset statistics and defect analysis",
+    "Cleaned dataset and quality report generation"
+  ],
+  challenges:
+    "Developing a unified cleaning workflow for two different data modalities, identifying suitable features for defect classification, handling different defect types, and ensuring that repaired data preserves its original structure and integrity.",
+  results:
+    "Achieved 99.5% accuracy for the tabular Extra Trees model on the UCI Breast Cancer Wisconsin Diagnostic dataset and 94.25% accuracy for the image Extra Trees model on CIFAR-10. The tabular model also achieved 100% missing-value detection recall and approximately 77.14% outlier detection recall in controlled experiments.",
+  architecture:
+    "React + Vite frontend with a Python FastAPI backend. Pandas and NumPy handle data preprocessing, while Scikit-learn Extra Trees models support defect classification. ADDA performs defect detection, ADRA applies suitable repair strategies, and ARVA validates the repaired output.",
+  futureScope:
+    "Integrate advanced image restoration models such as CNNs and autoencoders, improve defect detection across diverse real-world datasets, enhance missing-image recovery, support additional file formats, and introduce explainable repair recommendations."
+},
+// ── Project 2 ──────────────────────────────────────────────────────────────
   {
-    id: 1,
+    id: 2,
     title: "BlinkSense: Driver Drowsiness Detection",
     description:
       "A real-time driver safety system that uses eye-metric analysis to detect drowsiness and trigger instant alerts to prevent road accidents.",
@@ -89,38 +132,6 @@ export const projects = [
       "Python + OpenCV pipeline with dlib facial landmark detection and EAR-based fatigue classification.",
     futureScope:
       "Integrate head-pose estimation and yawning detection for multi-modal fatigue analysis.",
-  },
-  // ── Project 2 ──────────────────────────────────────────────────────────────
-  {
-    id: 2,
-    title: "Disaster Preparedness – Community Health Inventory",
-    description:
-      "An AI-powered disaster and public health platform with real-time risk prediction, outbreak detection, and a multilingual LLM assistant.",
-    longDescription:
-      "Built to improve emergency response and community resilience, this platform aggregates health and environmental data to predict disaster risks, detect disease outbreaks early, and provide multilingual guidance through an LLM-powered assistant.",
-    category: "AI/ML",
-    tech: ["Python", "Machine Learning", "LLM", "NLP", "React.js", "Node.js"],
-    image: "/disaster-platform.jpg",
-    github: "https://github.com/Sameera-20072005/Disaster_Preparedness_Dashboard.git",
-    live: "https://disaster-preparedness-dashboard-75t.vercel.app",
-    featured: true,
-    placeholder: false,
-    problem:
-      "Communities in disaster-prone areas lack accessible, real-time tools for health risk assessment and emergency guidance.",
-    features: [
-      "Real-time disaster risk prediction",
-      "Disease outbreak detection",
-      "Multilingual LLM assistant",
-      "Community health inventory dashboard",
-    ],
-    challenges:
-      "Integrating multilingual LLM responses with real-time risk data while keeping latency low for emergency use cases.",
-    results:
-      "Finalist at Dr. Kalam Awards 2025 and Top 10 at Hackverse Hackathon 2026 with this project.",
-    architecture:
-      "ML risk models feeding a React dashboard, backed by a Node.js API and an LLM assistant layer for multilingual Q&A.",
-    futureScope:
-      "Add IoT sensor integration for real-time environmental data and offline-capable mobile app.",
   },
   // ── Project 3 ──────────────────────────────────────────────────────────────
   {
@@ -154,75 +165,10 @@ export const projects = [
     futureScope:
       "Add real-time chat, video sessions, and a reputation/rating system for skill providers.",
   },
+  
   // ── Project 4 ──────────────────────────────────────────────────────────────
-  {
+   {
     id: 4,
-    title: "Bella Boutique",
-    description:
-      "A full-stack e-commerce web application built using the MERN stack that delivers a seamless online shopping experience through a modern, responsive interface.",
-    longDescription:
-      "Bella Boutique is a production-ready MERN stack e-commerce platform featuring secure backend APIs, dynamic product browsing, efficient client-server communication, and a fully responsive UI. The frontend is deployed on Vercel and the backend on Render.",
-    category: "Web Development",
-    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JavaScript", "Vercel", "Render"],
-    image: "/boutique.jpg",
-    github: "https://github.com/Sameera-20072005/MERN_TCSS.git",
-    live: "https://mern-tcss-ynkw.vercel.app/",
-    featured: false,
-    placeholder: false,
-    problem:
-      "Small boutique businesses need an affordable, modern e-commerce presence without complex setup.",
-    features: [
-      "Secure backend REST APIs",
-      "Dynamic product browsing & filtering",
-      "User authentication & session management",
-      "Responsive modern UI",
-      "Frontend on Vercel, Backend on Render",
-    ],
-    challenges:
-      "Ensuring seamless client-server communication and production deployment across two separate hosting platforms.",
-    results:
-      "Fully deployed full-stack e-commerce application with end-to-end shopping flows.",
-    architecture:
-      "React.js frontend (Vercel) + Express.js/Node.js REST API (Render) + MongoDB Atlas database.",
-    futureScope:
-      "Add payment gateway integration, order tracking, and an admin dashboard.",
-  },
-  // ── Project 5 ──────────────────────────────────────────────────────────────
-  {
-    id: 5,
-    title: "Smart Tourist Safety Monitoring & Incident Response",
-    description:
-      "An AI-powered web application that enhances tourist safety through real-time location tracking, geo-fencing, and blockchain-based digital identity.",
-    longDescription:
-      "This system detects risks in real time, provides instant SOS alerts, and connects tourists with nearby authorities and emergency services for faster incident response. Blockchain-based digital identity ensures secure and verifiable tourist credentials.",
-    category: "AI/ML",
-    tech: ["Python", "AI/ML", "Blockchain", "React.js", "Node.js", "Geo-fencing", "REST APIs"],
-    image: "/tourist.jpeg",
-    github: "https://github.com/Sameera-20072005/Smart-Tourist-Monitoring-System.git",
-    live: "#",
-    featured: false,
-    placeholder: false,
-    problem:
-      "Tourists in unfamiliar locations face safety risks with limited access to real-time emergency assistance.",
-    features: [
-      "Real-time location tracking & geo-fencing",
-      "Blockchain-based digital identity",
-      "Instant SOS alert system",
-      "Connection to nearby authorities & emergency services",
-      "AI-powered risk detection",
-    ],
-    challenges:
-      "Integrating blockchain identity with real-time geo-fencing and emergency response systems at low latency.",
-    results:
-      "A comprehensive tourist safety platform enabling faster emergency response and secure identity verification.",
-    architecture:
-      "React.js frontend + Node.js API + AI risk detection layer + blockchain identity module.",
-    futureScope:
-      "Add multilingual support, offline SOS capability, and integration with national emergency databases.",
-  },
-  // ── Project 6 ──────────────────────────────────────────────────────────────
-  {
-    id: 6,
     title: "ResearchMind AI",
     description:
       "A production-ready Agentic Multi-Agent Research Intelligence Platform for scientific literature synthesis and intelligent question answering.",
@@ -254,6 +200,104 @@ export const projects = [
       "LangGraph multi-agent orchestration + LLM reasoning layer + React.js frontend with React Flow visualisation.",
     futureScope:
       "Add citation graph analysis, real-time paper ingestion from arXiv, and collaborative annotation features.",
+  },
+ // ── Project 5 ──────────────────────────────────────────────────────────────
+  {
+    id: 5,
+    title: "Disaster Preparedness – Community Health Inventory",
+    description:
+      "An AI-powered disaster and public health platform with real-time risk prediction, outbreak detection, and a multilingual LLM assistant.",
+    longDescription:
+      "Built to improve emergency response and community resilience, this platform aggregates health and environmental data to predict disaster risks, detect disease outbreaks early, and provide multilingual guidance through an LLM-powered assistant.",
+    category: "AI/ML",
+    tech: ["Python", "Machine Learning", "LLM", "NLP", "React.js", "Node.js"],
+    image: "/disaster-platform.jpg",
+    github: "https://github.com/Sameera-20072005/Disaster_Preparedness_Dashboard.git",
+    live: "https://disaster-preparedness-dashboard-75t.vercel.app",
+    featured: true,
+    placeholder: false,
+    problem:
+      "Communities in disaster-prone areas lack accessible, real-time tools for health risk assessment and emergency guidance.",
+    features: [
+      "Real-time disaster risk prediction",
+      "Disease outbreak detection",
+      "Multilingual LLM assistant",
+      "Community health inventory dashboard",
+    ],
+    challenges:
+      "Integrating multilingual LLM responses with real-time risk data while keeping latency low for emergency use cases.",
+    results:
+      "Finalist at Dr. Kalam Awards 2025 and Top 10 at Hackverse Hackathon 2026 with this project.",
+    architecture:
+      "ML risk models feeding a React dashboard, backed by a Node.js API and an LLM assistant layer for multilingual Q&A.",
+    futureScope:
+      "Add IoT sensor integration for real-time environmental data and offline-capable mobile app.",
+  },
+ // ── Project 6 ──────────────────────────────────────────────────────────────
+  {
+    id: 6,
+    title: "Bella Boutique",
+    description:
+      "A full-stack e-commerce web application built using the MERN stack that delivers a seamless online shopping experience through a modern, responsive interface.",
+    longDescription:
+      "Bella Boutique is a production-ready MERN stack e-commerce platform featuring secure backend APIs, dynamic product browsing, efficient client-server communication, and a fully responsive UI. The frontend is deployed on Vercel and the backend on Render.",
+    category: "Web Development",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JavaScript", "Vercel", "Render"],
+    image: "/boutique.jpg",
+    github: "https://github.com/Sameera-20072005/MERN_TCSS.git",
+    live: "https://mern-tcss-ynkw.vercel.app/",
+    featured: false,
+    placeholder: false,
+    problem:
+      "Small boutique businesses need an affordable, modern e-commerce presence without complex setup.",
+    features: [
+      "Secure backend REST APIs",
+      "Dynamic product browsing & filtering",
+      "User authentication & session management",
+      "Responsive modern UI",
+      "Frontend on Vercel, Backend on Render",
+    ],
+    challenges:
+      "Ensuring seamless client-server communication and production deployment across two separate hosting platforms.",
+    results:
+      "Fully deployed full-stack e-commerce application with end-to-end shopping flows.",
+    architecture:
+      "React.js frontend (Vercel) + Express.js/Node.js REST API (Render) + MongoDB Atlas database.",
+    futureScope:
+      "Add payment gateway integration, order tracking, and an admin dashboard.",
+  },
+  // ── Project 7 ──────────────────────────────────────────────────────────────
+  {
+    id: 7,
+    title: "Smart Tourist Safety Monitoring & Incident Response",
+    description:
+      "An AI-powered web application that enhances tourist safety through real-time location tracking, geo-fencing, and blockchain-based digital identity.",
+    longDescription:
+      "This system detects risks in real time, provides instant SOS alerts, and connects tourists with nearby authorities and emergency services for faster incident response. Blockchain-based digital identity ensures secure and verifiable tourist credentials.",
+    category: "AI/ML",
+    tech: ["Python", "AI/ML", "Blockchain", "React.js", "Node.js", "Geo-fencing", "REST APIs"],
+    image: "/tourist.jpeg",
+    github: "https://github.com/Sameera-20072005/Smart-Tourist-Monitoring-System.git",
+    live: "#",
+    featured: false,
+    placeholder: false,
+    problem:
+      "Tourists in unfamiliar locations face safety risks with limited access to real-time emergency assistance.",
+    features: [
+      "Real-time location tracking & geo-fencing",
+      "Blockchain-based digital identity",
+      "Instant SOS alert system",
+      "Connection to nearby authorities & emergency services",
+      "AI-powered risk detection",
+    ],
+    challenges:
+      "Integrating blockchain identity with real-time geo-fencing and emergency response systems at low latency.",
+    results:
+      "A comprehensive tourist safety platform enabling faster emergency response and secure identity verification.",
+    architecture:
+      "React.js frontend + Node.js API + AI risk detection layer + blockchain identity module.",
+    futureScope:
+      "Add multilingual support, offline SOS capability, and integration with national emergency databases.",
   },
 ];
 
