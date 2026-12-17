@@ -201,41 +201,9 @@ export const projects = [
     futureScope:
       "Add citation graph analysis, real-time paper ingestion from arXiv, and collaborative annotation features.",
   },
- // ── Project 5 ──────────────────────────────────────────────────────────────
+  // ── Project 5 ──────────────────────────────────────────────────────────────
   {
     id: 5,
-    title: "Disaster Preparedness – Community Health Inventory",
-    description:
-      "An AI-powered disaster and public health platform with real-time risk prediction, outbreak detection, and a multilingual LLM assistant.",
-    longDescription:
-      "Built to improve emergency response and community resilience, this platform aggregates health and environmental data to predict disaster risks, detect disease outbreaks early, and provide multilingual guidance through an LLM-powered assistant.",
-    category: "AI/ML",
-    tech: ["Python", "Machine Learning", "LLM", "NLP", "React.js", "Node.js"],
-    image: "/disaster-platform.jpg",
-    github: "https://github.com/Sameera-20072005/Disaster_Preparedness_Dashboard.git",
-    live: "https://disaster-preparedness-dashboard-75t.vercel.app",
-    featured: false,
-    placeholder: false,
-    problem:
-      "Communities in disaster-prone areas lack accessible, real-time tools for health risk assessment and emergency guidance.",
-    features: [
-      "Real-time disaster risk prediction",
-      "Disease outbreak detection",
-      "Multilingual LLM assistant",
-      "Community health inventory dashboard",
-    ],
-    challenges:
-      "Integrating multilingual LLM responses with real-time risk data while keeping latency low for emergency use cases.",
-    results:
-      "Finalist at Dr. Kalam Awards 2025 and Top 10 at Hackverse Hackathon 2026 with this project.",
-    architecture:
-      "ML risk models feeding a React dashboard, backed by a Node.js API and an LLM assistant layer for multilingual Q&A.",
-    futureScope:
-      "Add IoT sensor integration for real-time environmental data and offline-capable mobile app.",
-  },
- // ── Project 6 ──────────────────────────────────────────────────────────────
-  {
-    id: 6,
     title: "Bella Boutique",
     description:
       "A full-stack e-commerce web application built using the MERN stack that delivers a seamless online shopping experience through a modern, responsive interface.",
@@ -266,9 +234,9 @@ export const projects = [
     futureScope:
       "Add payment gateway integration, order tracking, and an admin dashboard.",
   },
-  // ── Project 7 ──────────────────────────────────────────────────────────────
+  // ── Project 6 ──────────────────────────────────────────────────────────────
   {
-    id: 7,
+    id: 6,
     title: "Smart Tourist Safety Monitoring & Incident Response",
     description:
       "An AI-powered web application that enhances tourist safety through real-time location tracking, geo-fencing, and blockchain-based digital identity.",
