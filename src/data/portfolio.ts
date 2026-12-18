@@ -179,7 +179,7 @@ export const projects = [
     image: "/researchmindai.jpeg",
     github: "https://github.com/Sameera-20072005/ResearchMindAI_GenAI_Internship.git",
     live: "https://research-mind-ai-gen-ai-internship.vercel.app/",
-    featured: false,
+    featured: true,
     placeholder: false,
     problem:
       "Researchers spend enormous time manually reviewing and synthesising large volumes of scientific literature.",
