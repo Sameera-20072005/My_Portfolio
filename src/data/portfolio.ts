@@ -42,7 +42,7 @@ export const skills = {
   "Programming Languages": ["C++", "Python", "Java"],
   "Web Technologies": ["HTML", "CSS", "JavaScript", "React.js", "Node.js", "Express.js"],
   "Databases": ["MySQL", "MongoDB"],
-  "AI & Data Science": ["Pandas", "NumPy", "Machine Learning"],
+  "AI & Data Science": ["Pandas", "NumPy", "Machine Learning","Matplotlib"],
   "Tools & Platforms": ["VS Code","GitHub","Figma","Canva","Jupyter Notebook","MySQL Workbench","Excel",],
   "Core Concepts": ["Data Structures & Algorithms", "OOP", "DBMS"],
 };
