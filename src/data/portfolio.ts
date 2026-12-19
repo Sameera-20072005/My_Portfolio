@@ -39,7 +39,7 @@ export const aboutContent = {
 
 // ─── Skills ───────────────────────────────────────────────────────────────────
 export const skills = {
-  "Programming Languages": ["C", "C++", "Python", "Java"],
+  "Programming Languages": ["C++", "Python", "Java"],
   "Web Technologies": ["HTML", "CSS", "JavaScript", "React.js", "Node.js", "Express.js"],
   "Databases": ["MySQL", "MongoDB"],
   "AI & Data Science": ["Pandas", "NumPy", "Machine Learning"],
