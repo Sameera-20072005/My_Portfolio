@@ -42,18 +42,9 @@ export const skills = {
   "Programming Languages": ["C", "C++", "Python", "Java"],
   "Web Technologies": ["HTML", "CSS", "JavaScript", "React.js", "Node.js", "Express.js"],
   "Databases": ["MySQL", "MongoDB"],
-  "AI & Data Science": ["Pandas", "NumPy", "Machine Learning", "Computer Vision", "NLP", "LangGraph"],
-  "Tools & Platforms": [
-    "VS Code",
-    "GitHub",
-    "Figma",
-    "Canva",
-    "Jupyter Notebook",
-    "MySQL Workbench",
-    "Excel",
-    "MATLAB",
-  ],
-  "Core Concepts": ["Data Structures & Algorithms", "OOP", "DBMS", "REST APIs", "SDLC"],
+  "AI & Data Science": ["Pandas", "NumPy", "Machine Learning"],
+  "Tools & Platforms": ["VS Code","GitHub","Figma","Canva","Jupyter Notebook","MySQL Workbench","Excel",],
+  "Core Concepts": ["Data Structures & Algorithms", "OOP", "DBMS"],
 };
 
 // ─── Projects ─────────────────────────────────────────────────────────────────
