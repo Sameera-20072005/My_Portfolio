@@ -361,8 +361,8 @@ export const certificateImages = [
   { id: 18, image: "/achievements/certificates/certificate18.png" },
   { id: 19, image: "/achievements/certificates/certificate19.png" },
   { id: 20, image: "/achievements/certificates/certificate20.png" },
-  { id: 20, image: "/achievements/certificates/certificate20.png" },
-  { id: 20, image: "/achievements/certificates/certificate20.png" },
+  { id: 21, image: "/achievements/certificates/certificate21.png" },
+  { id: 22, image: "/achievements/certificates/certificate22.png" },
 ];
 
 // ─── Coding Platforms ─────────────────────────────────────────────────────────
