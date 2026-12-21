@@ -342,9 +342,9 @@ export const hackathonImages = [
 
 export const certificateImages = [
   { id: 1, image: "/achievements/certificates/certificate1.png" },
-  { id: 2, image: "/achievements/certificates/certificate2.png" },
+  { id: 2, image: "/achievements/certificates/certificate2.jpeg" },
   { id: 3, image: "/achievements/certificates/certificate3.jpeg" },
-  { id: 4, image: "/achievements/certificates/certificate4.jpeg" },
+  { id: 4, image: "/achievements/certificates/certificate4.png" },
   { id: 5, image: "/achievements/certificates/certificate5.png" },
   { id: 6, image: "/achievements/certificates/certificate6.png" },
   { id: 7, image: "/achievements/certificates/certificate7.jpg" },
