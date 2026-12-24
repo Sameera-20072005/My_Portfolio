@@ -9,7 +9,7 @@ export const personalInfo = {
     "MERN Stack Developer",
     "Open Source Enthusiast",
   ],
-  bio: "I'm a B.Tech student specialising in Artificial Intelligence & Data Science at Sri Eshwar College of Engineering. I enjoy building real-world solutions — from driver safety systems powered by computer vision to full-stack web platforms — and I'm always looking for the next problem worth solving.",
+  bio: "I'm a B.Tech student specialising in Artificial Intelligence & Data Science at Sri Eshwar College of Engineering. I enjoy building real-world solutions — from driver safety systems powered by computer vision to full-stack web platforms .",
   location: "Coimbatore, Tamil Nadu, India",
   email: "sameera.t2024aids@sece.ac.in",
   phone: "+91 8925124588",
