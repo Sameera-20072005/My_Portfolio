@@ -319,7 +319,7 @@ export const education = [
 
 // ─── Achievements (animated counters) ────────────────────────────────────────
 export const achievements = [
-  { label: "Problems Solved", value: 1800, suffix: "+", icon: "Brain" },
+  { label: "Problems Solved", value: 1900, suffix: "+", icon: "Brain" },
   { label: "LeetCode Problems", value: 300, suffix: "+", icon: "Code2" },
   { label: "HackerRank Problems", value: 100, suffix: "", icon: "Trophy" },
   { label: "Certifications", value: 20, suffix: "", icon: "Award" },
