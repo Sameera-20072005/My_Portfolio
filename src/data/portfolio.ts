@@ -336,7 +336,7 @@ export const hackathonImages = [
   { id: 3, image: "/achievements/hackathons/hackathon3.jpeg", label: "Kurukshethra 2026 at Anna University, Chennai" },
   { id: 4, image: "/achievements/hackathons/hackathon4.jpeg", label: "GameJam 2026 at Sri Eshwar College of Engineering,Coimbatore." },
   { id: 5, image: "/achievements/hackathons/hackathon5.jpeg", label: "Dr. Kalam Young Achiever Awards 2025" },
-  { id: 6, image: "/achievements/hackathons/hackathon6.jpeg", label: "Showcasing a project at a hackathon" },
+  { id: 6, image: "/achievements/hackathons/hackathon6.jpeg", label: "Creatathon 2024 at Sri Eshwar College of Engineering,Coimbatore" },
   { id: 7, image: "/achievements/hackathons/AlgoQueen.png", label: "ICPC AlgoQueen 2026 rank holders" },
 ];
 
