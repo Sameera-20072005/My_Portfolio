@@ -331,7 +331,7 @@ export const achievements = [
 // Two categories: Hackathons (6 images) and Certificates (10 images)
 // Place images in: public/achievements/hackathons/ and public/achievements/certificates/
 export const hackathonImages = [
-  { id: 1, image: "/achievements/hackathons/hackathon1.jpeg", label: "Team photo at a hackathon event" },
+  { id: 1, image: "/achievements/hackathons/hackathon1.jpeg", label: "Top 10 at Hackverse Hackathon,KPRIET,Coimbatore." },
   { id: 2, image: "/achievements/hackathons/hackathon2.jpeg", label: "Hackathon team at Anna University, Chennai" },
   { id: 3, image: "/achievements/hackathons/hackathon3.jpeg", label: "Team visit to Anna University" },
   { id: 4, image: "/achievements/hackathons/hackathon4.jpeg", label: "Team photo after a project presentation" },
