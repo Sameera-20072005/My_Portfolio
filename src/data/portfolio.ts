@@ -331,13 +331,13 @@ export const achievements = [
 // Two categories: Hackathons (6 images) and Certificates (10 images)
 // Place images in: public/achievements/hackathons/ and public/achievements/certificates/
 export const hackathonImages = [
-  { id: 1, image: "/achievements/hackathons/hackathon1.jpeg" },
-  { id: 2, image: "/achievements/hackathons/hackathon2.jpeg" },
-  { id: 3, image: "/achievements/hackathons/hackathon3.jpeg" },
-  { id: 4, image: "/achievements/hackathons/hackathon4.jpeg" },
-  { id: 5, image: "/achievements/hackathons/hackathon5.jpeg" },
-  { id: 6, image: "/achievements/hackathons/hackathon6.jpeg" },
-  { id: 7, image: "/achievements/hackathons/AlgoQueen.png" },
+  { id: 1, image: "/achievements/hackathons/hackathon1.jpeg", label: "Team photo at a hackathon event" },
+  { id: 2, image: "/achievements/hackathons/hackathon2.jpeg", label: "Hackathon team at Anna University, Chennai" },
+  { id: 3, image: "/achievements/hackathons/hackathon3.jpeg", label: "Team visit to Anna University" },
+  { id: 4, image: "/achievements/hackathons/hackathon4.jpeg", label: "Team photo after a project presentation" },
+  { id: 5, image: "/achievements/hackathons/hackathon5.jpeg", label: "Dr. Kalam Young Achiever Awards 2025" },
+  { id: 6, image: "/achievements/hackathons/hackathon6.jpeg", label: "Showcasing a project at a hackathon" },
+  { id: 7, image: "/achievements/hackathons/AlgoQueen.png", label: "ICPC AlgoQueen 2026 rank holders" },
 ];
 
 export const certificateImages = [
