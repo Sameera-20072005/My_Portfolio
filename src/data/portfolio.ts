@@ -332,7 +332,7 @@ export const achievements = [
 // Place images in: public/achievements/hackathons/ and public/achievements/certificates/
 export const hackathonImages = [
   { id: 1, image: "/achievements/hackathons/hackathon1.jpeg", label: "Top 10 at Hackverse Hackathon,KPRIET,Coimbatore." },
-  { id: 2, image: "/achievements/hackathons/hackathon2.jpeg", label: "Project Expo,Kurukshethra 2026 at Anna University, Chennai" },
+  { id: 2, image: "/achievements/hackathons/hackathon2.jpeg", label: "Finalist of Project Expo,Kurukshethra 2026 at Anna University, Chennai" },
   { id: 3, image: "/achievements/hackathons/hackathon3.jpeg", label: "Kurukshethra 2026 at Anna University, Chennai" },
   { id: 4, image: "/achievements/hackathons/hackathon4.jpeg", label: "GameJam 2026 at Sri Eshwar College of Engineering,Coimbatore." },
   { id: 5, image: "/achievements/hackathons/hackathon5.jpeg", label: "Dr. Kalam Young Achiever Awards 2025" },
