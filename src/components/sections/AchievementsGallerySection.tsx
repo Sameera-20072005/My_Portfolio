@@ -5,7 +5,7 @@ import { ImageIcon, X, Trophy, Award } from "lucide-react";
 import { hackathonImages, certificateImages } from "@/data/portfolio";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-type GalleryItem = { id: number; image: string };
+type GalleryItem = { id: number; image: string; label?: string };
 
 const TABS = [
   { key: "hackathons",   label: "Hackathons",   icon: Trophy, gradient: "linear-gradient(135deg, #97A5EE, #B795E4)" },
@@ -41,7 +41,7 @@ function GalleryCard({ item, index, onClick }: { item: GalleryItem; index: numbe
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={item.image}
-          alt={`Gallery image ${item.id}`}
+          alt={item.label || `Gallery image ${item.id}`}
           className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ${
             loaded && !errored ? "opacity-100" : "opacity-0"
           }`}
@@ -49,6 +49,11 @@ function GalleryCard({ item, index, onClick }: { item: GalleryItem; index: numbe
           onError={() => setErrored(true)}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[rgba(151,165,238,0.3)] via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+        {item.label && (
+          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-3 pt-8">
+            <p className="text-sm font-medium leading-snug text-white drop-shadow-md">{item.label}</p>
+          </div>
+        )}
       </div>
     </motion.div>
   );
@@ -77,7 +82,7 @@ function Lightbox({ item, onClose }: { item: GalleryItem; onClose: () => void })
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={item.image}
-            alt={`Gallery image ${item.id}`}
+            alt={item.label || `Gallery image ${item.id}`}
             className="w-full max-h-[70vh] object-contain"
             onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = "none"; }}
           />
@@ -88,6 +93,7 @@ function Lightbox({ item, onClose }: { item: GalleryItem; onClose: () => void })
             <X className="w-4 h-4" />
           </button>
         </div>
+        {item.label && <p className="px-4 py-3 text-sm text-foreground">{item.label}</p>}
       </motion.div>
     </motion.div>
   );
